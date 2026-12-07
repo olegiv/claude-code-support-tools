@@ -26,6 +26,11 @@
     "pr-review-toolkit@anthropic-plugin-directory": true
   },
   "feedbackDrafts": "off",
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
   "alwaysThinkingEnabled": true,
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
